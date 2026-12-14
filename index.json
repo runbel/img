@@ -268,5 +268,25 @@
   "bytes": 62937,
   "at": "2026-12-12 04:12",
   "url": "https://runbel.github.io/img/p75/1871f8360d4e.jpg"
+ },
+ {
+  "path": "p107/27a2ffbc2e73.jpg",
+  "product": "107",
+  "source": "107_누끼A_2단_1000_20261214.jpg",
+  "w": 1000,
+  "h": 1000,
+  "bytes": 102719,
+  "at": "2026-12-14 18:31",
+  "url": "https://runbel.github.io/img/p107/27a2ffbc2e73.jpg"
+ },
+ {
+  "path": "p107/b71c7d49761e.jpg",
+  "product": "107",
+  "source": "107_누끼B_2단_1000_20261214.jpg",
+  "w": 1000,
+  "h": 1000,
+  "bytes": 99030,
+  "at": "2026-12-14 18:31",
+  "url": "https://runbel.github.io/img/p107/b71c7d49761e.jpg"
  }
 ]
