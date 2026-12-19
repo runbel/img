@@ -1738,5 +1738,35 @@
   "bytes": 506916,
   "at": "2026-12-19 19:58",
   "url": "https://runbel.github.io/img/p60/de1c848d3604.jpg"
+ },
+ {
+  "path": "p60/6cbc42cf7f01.jpg",
+  "product": "60",
+  "source": "60_top_review.jpg",
+  "w": 780,
+  "h": 2010,
+  "bytes": 265111,
+  "at": "2026-12-19 20:02",
+  "url": "https://runbel.github.io/img/p60/6cbc42cf7f01.jpg"
+ },
+ {
+  "path": "p60/dc35ef2b8dca.jpg",
+  "product": "60",
+  "source": "60_리뷰영상_정지.jpg",
+  "w": 780,
+  "h": 754,
+  "bytes": 97765,
+  "at": "2026-12-19 20:02",
+  "url": "https://runbel.github.io/img/p60/dc35ef2b8dca.jpg"
+ },
+ {
+  "path": "p60/45b192e9531e.jpg",
+  "product": "60",
+  "source": "60_bottom_rest.jpg",
+  "w": 780,
+  "h": 1720,
+  "bytes": 238970,
+  "at": "2026-12-19 20:02",
+  "url": "https://runbel.github.io/img/p60/45b192e9531e.jpg"
  }
 ]
