@@ -1880,16 +1880,6 @@
   "url": "https://runbel.github.io/img/p108/92b35ec9d9c8.jpg"
  },
  {
-  "path": "p108/0290b1b4f70e.jpg",
-  "product": "108",
-  "source": "108_D_서서쓱쓱_구성카드.jpg",
-  "w": 1254,
-  "h": 1254,
-  "bytes": 341576,
-  "at": "2026-12-21 15:14",
-  "url": "https://runbel.github.io/img/p108/0290b1b4f70e.jpg"
- },
- {
   "path": "p108/1d68ecc0efd1.jpg",
   "product": "108",
   "source": "108_B_길이딱고정.jpg",
@@ -1918,5 +1908,15 @@
   "bytes": 171163,
   "at": "2026-12-21 15:14",
   "url": "https://runbel.github.io/img/p108/1fd0d226548d.jpg"
+ },
+ {
+  "path": "p108/0290b1b4f70e.jpg",
+  "product": "108",
+  "source": "108_D_서서쓱쓱_구성카드.jpg",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 341576,
+  "at": "2026-12-21 15:26",
+  "url": "https://runbel.github.io/img/p108/0290b1b4f70e.jpg"
  }
 ]
