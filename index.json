@@ -2900,16 +2900,6 @@
   "url": "https://runbel.github.io/img/p74/5d71d64d883f.jpg"
  },
  {
-  "path": "p74/1b7ce5f94e3d.jpg",
-  "product": "74",
-  "source": "AI표시_한줄.jpg",
-  "w": 780,
-  "h": 70,
-  "bytes": 7014,
-  "at": "2026-12-24 15:49",
-  "url": "https://runbel.github.io/img/p74/1b7ce5f94e3d.jpg"
- },
- {
   "path": "p32/78a1783538f4.webp",
   "product": "32",
   "source": "05_32_야광네일스티커.webp",
@@ -2948,5 +2938,15 @@
   "bytes": 7014,
   "at": "2026-12-24 17:06",
   "url": "https://runbel.github.io/img/p35/1b7ce5f94e3d.jpg"
+ },
+ {
+  "path": "p74/1b7ce5f94e3d.jpg",
+  "product": "74",
+  "source": "AI표시_한줄.jpg",
+  "w": 780,
+  "h": 70,
+  "bytes": 7014,
+  "at": "2026-12-24 17:07",
+  "url": "https://runbel.github.io/img/p74/1b7ce5f94e3d.jpg"
  }
 ]
